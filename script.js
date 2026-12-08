@@ -19,7 +19,7 @@ const answers = [
 
   "Every worthwhile attempt provides either a desirable outcome or valuable experience. Judge yourself by your decisions and actions rather than outcomes. Many seemingly lucky people simply made more attempts. Actively seek opportunities with limited downside and substantial upside. Do not fear failure; fear repeatedly sacrificing opportunities through inaction.",
 
-  "Act according to your values rather than your immediate emotions. Accept discomfort instead of waiting for it to disappear. Confidence and momentum develop through repeated action. When unmotivated, break tasks into smaller steps. Follow your schedule, focus completely on your work, avoid unnecessary distractions, and take intentional breaks. Learn to enjoy the process itself.",
+  "Act according to your values rather than your immediate emotions. Make rules to follow like don't watch T.V. before 5PM. Accept discomfort instead of waiting for it to disappear. Confidence and momentum develop through repeated action. When unmotivated, break tasks into smaller steps. Follow your schedule, focus completely on your work, avoid unnecessary distractions, and take intentional breaks. Learn to enjoy the process itself.",
 
   "Thoughts influence emotions, emotions influence thoughts, and thoughts trigger other thoughts. Recognize these feedback loops without automatically believing them. Accept unwanted emotions without letting them dictate your behavior. Maintain positive self-talk based on your actions rather than external validation. Do not let other people control your emotional state.",
 
