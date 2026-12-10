@@ -35,7 +35,7 @@ const answers = [
 
 1. Follow your values, not your emotions. Establish rules and follow them, such as not watching TV before 4 PM. Doing some activities less will increase enjoyment while doing them so do that.
 
-2. Accept discomfort. Do not wait until you feel motivated. Confidence and momentum develop through repeated action.
+2. Accept discomfort. Do not wait until you feel motivated. Confidence and momentum develop through repeated action. Any unhealthy vice simply steals more happiness from the future.
 
 3. Start small. When unmotivated, break tasks into smaller, manageable steps.
 
