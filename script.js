@@ -27,15 +27,9 @@ const answers = [
 
 2. Initiative. Execute those actions. Most people underestimate what they could accomplish because they limit their own actions. Ask yourself what the ideal version of you would do, and then do it.`,
 
-  `There are 4 principles of failure and success.
+  `There is 1 principle of failure and success.
 
-1. Every worthwhile attempt is valuable. You either achieve a desirable outcome or gain valuable experience.
-
-2. Judge actions, not outcomes. Evaluate yourself based on your decisions and actions rather than their results.
-
-3. Create your own luck. Many seemingly lucky people simply made more attempts.
-
-4. Seek asymmetric opportunities. Pursue opportunities with limited downside and substantial upside. Do not fear failure; fear losing opportunities through inaction.`,
+1. Every worthwhile attempt is valuable. You either achieve a desirable outcome or gain valuable experience. Thus failure and success are both success. The biggest failure is neither. This create your own luck. Many seemingly lucky people simply made more attempts. Fear losing opportunities through inaction not an opportunity going bad. Mistakes are invisible. Imagine being fifty and alone and what will you regret. The failures or the fact that there was that attempt you could have done to make your life better.`,
 
   `There are 5 principles of discipline and freedom.
 
