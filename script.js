@@ -13,9 +13,9 @@ const questions = [
 ];
 
 const answers = [
-  `You have 3 dreams.
+  `You have 3 dreams and write these all down.
 
-1. Become the best version of yourself. Continuously develop your intelligence, initiative, discipline, and abilities.
+1. Become the best version of yourself. Continuously develop your intelligence, initiative, discipline, and abilities. This isn't even necessarily an end goal but something that needs to always be acted on. You should be an ultimate in ur values
 
 2. Find a wife you love. Build a meaningful relationship with someone you genuinely enjoy spending your life with.
 
@@ -23,7 +23,7 @@ const answers = [
 
   `There are 2 pillars of personal effectiveness.
 
-1. Intelligence. Determine the best actions to take. Continuously improve your ability to reason, learn, and make decisions.
+1. Intelligence. Determine the best actions to take. Continuously improve your ability to reason, learn, and make decisions. Mistakes in real life are invisible intelligences goal is to find these.
 
 2. Initiative. Execute those actions. Most people underestimate what they could accomplish because they limit their own actions. Ask yourself what the ideal version of you would do, and then do it.`,
 
@@ -33,7 +33,7 @@ const answers = [
 
   `There are 5 principles of discipline and freedom.
 
-1. Follow your values, not your emotions. Establish rules and follow them, such as not watching TV before 4 PM.
+1. Follow your values, not your emotions. Establish rules and follow them, such as not watching TV before 4 PM. Doing some activities less will increase enjoyment while doing them so do that.
 
 2. Accept discomfort. Do not wait until you feel motivated. Confidence and momentum develop through repeated action.
 
@@ -63,7 +63,7 @@ const answers = [
 
   `There are 5 principles of improvement.
 
-1. Practice deliberately. Simulate situations, invent problems, test strategies, and learn from feedback.
+1. Practice deliberately. Simulate situations, invent problems, test strategies, and learn from feedback. Good way to do this is Journal unique application of this journal every day. This should be studied like the bible.
 
 2. Confront your fears. Study what you fear, prepare for it, and then experience it.
 
