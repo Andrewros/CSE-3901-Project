@@ -13,25 +13,100 @@ const questions = [
 ];
 
 const answers = [
-  "Become the best version of yourself and achieve the freedom to live however you want. Build a network of friends, find a wife you love, play games, have adventures, and enjoy life like a kid. Pursue wealth as a means to freedom, not status. Never become financially free only to become a slave to social expectations.",
+  `You have 3 dreams.
 
-  "Intelligence and initiative. Intelligence determines the best actions; initiative ensures you perform them. Most people underestimate what they could accomplish because they limit their own actions. Develop both abilities. Ask yourself what the ideal version of you would do, and then do it.",
+1. Become the best version of yourself. Continuously develop your intelligence, initiative, discipline, and abilities.
 
-  "Every worthwhile attempt provides either a desirable outcome or valuable experience. Judge yourself by your decisions and actions rather than outcomes. Many seemingly lucky people simply made more attempts. Actively seek opportunities with limited downside and substantial upside. Do not fear failure; fear repeatedly sacrificing opportunities through inaction.",
+2. Find a wife you love. Build a meaningful relationship with someone you genuinely enjoy spending your life with.
 
-  "Act according to your values rather than your immediate emotions. Make rules to follow like don't watch T.V. before 5PM. Accept discomfort instead of waiting for it to disappear. Confidence and momentum develop through repeated action. When unmotivated, break tasks into smaller steps. Follow your schedule, focus completely on your work, avoid unnecessary distractions, and take intentional breaks. Learn to enjoy the process itself.",
+3. Build a network and become free. Build friendships, have adventures, play games, and enjoy life like a kid. Pursue wealth for freedom, not status. Never become financially free only to become a slave to social expectations.`,
 
-  "Thoughts influence emotions, emotions influence thoughts, and thoughts trigger other thoughts. Recognize these feedback loops without automatically believing them. Accept unwanted emotions without letting them dictate your behavior. Maintain positive self-talk based on your actions rather than external validation. Do not let other people control your emotional state.",
+  `There are 2 pillars of personal effectiveness.
 
-  "Accept uncertainty and evaluate actions by their expected long-term value. Update beliefs using evidence, test assumptions, and consider alternative explanations. Ask what would have to be true for something to make sense. Distinguish between thought mode and action mode: think when thinking is useful, but execute once a decision has been made. Do not confuse thinking with progress.",
+1. Intelligence. Determine the best actions to take. Continuously improve your ability to reason, learn, and make decisions.
 
-  "Practice deliberately. Simulate situations, invent problems, test strategies, and learn from feedback. Study what you fear, prepare for it, and then experience it. Train observation, reasoning, communication, influence, and initiative. Repeatedly apply what you learn until it becomes intuitive. Protect your sleep, exercise, and meditate to maintain your capabilities.",
+2. Initiative. Execute those actions. Most people underestimate what they could accomplish because they limit their own actions. Ask yourself what the ideal version of you would do, and then do it.`,
 
-  "Take initiative. Many people want the same friendships, conversations, and experiences that you do but are afraid to initiate them. Talk to at least five people daily. Be confident, playful, curious, and energetic. Express your interest without neediness. Focus on whether you genuinely like someone rather than whether they like you. Respect rejection and never chase someone who wants distance.",
+  `There are 4 principles of failure and success.
 
-  "Observe carefully, understand people's incentives, and consider their perspectives. Identify assumptions, prepare ahead, preserve useful private information, and adapt when circumstances change. Learn negotiation and influence. Remember that some battles are best won by not fighting. Do not waste time seeking approval or arguing with people when nothing valuable can be gained.",
+1. Every worthwhile attempt is valuable. You either achieve a desirable outcome or gain valuable experience.
 
-  "Be frugal and continuously experiment with low-cost business opportunities alongside your other responsibilities. Validate demand, limit downside, learn from failures, and scale successes. There is no fixed limit to how many businesses you can attempt over your lifetime. Build wealth to finance the life you actually want, not to impress others."
+2. Judge actions, not outcomes. Evaluate yourself based on your decisions and actions rather than their results.
+
+3. Create your own luck. Many seemingly lucky people simply made more attempts.
+
+4. Seek asymmetric opportunities. Pursue opportunities with limited downside and substantial upside. Do not fear failure; fear losing opportunities through inaction.`,
+
+  `There are 5 principles of discipline and freedom.
+
+1. Follow your values, not your emotions. Establish rules and follow them, such as not watching TV before 4 PM.
+
+2. Accept discomfort. Do not wait until you feel motivated. Confidence and momentum develop through repeated action.
+
+3. Start small. When unmotivated, break tasks into smaller, manageable steps.
+
+4. Protect your attention. Follow your schedule, focus completely on your work, avoid unnecessary distractions, and take intentional breaks.
+
+5. Enjoy the process. Learn to enjoy performing the work itself rather than only achieving its outcome.`,
+
+  `There are 4 principles of controlling your internal world.
+
+1. Recognize feedback loops. Thoughts influence emotions, emotions influence thoughts, and thoughts trigger other thoughts.
+
+2. Accept your emotions. Allow unwanted emotions to exist without letting them dictate your behavior.
+
+3. Develop internal validation. Maintain positive self-talk based on your actions. Do not let other people control your emotional state.`,
+
+  `There are 4 principles of thinking and decision-making.
+
+1. Think in expected value. Accept uncertainty and evaluate actions by their expected long-term value.
+
+2. Think scientifically. Update your beliefs using evidence and test your assumptions.
+
+3. Consider alternatives. Explore alternative explanations and ask what would have to be true for something to make sense.
+
+4. Separate thought mode from action mode. Think when thinking is useful, but execute once a decision has been made without second guessing.`,
+
+  `There are 5 principles of improvement.
+
+1. Practice deliberately. Simulate situations, invent problems, test strategies, and learn from feedback.
+
+2. Confront your fears. Study what you fear, prepare for it, and then experience it.
+
+3. Develop fundamental abilities. Train observation, reasoning, communication, influence, and initiative.
+
+4. Internalize knowledge. Repeatedly apply what you learn until it becomes intuitive.
+
+5. Maintain your capabilities. Protect your sleep, exercise regularly, and meditate.`,
+
+  `There are 5 principles of social interaction.
+
+1. Take initiative. Many people want the same friendships, conversations, and experiences that you do but are afraid to initiate them. Practice this by talking to 5 people per day.
+
+2. Be confident, playful, curious, and energetic.
+
+3. Seek connection, not validation. Express interest without neediness. Focus on whether you genuinely like someone rather than whether they like you.
+
+4. Respect rejection. Never chase someone who wants distance. Some people will just value different things than you just like you value different things than them.`,
+
+  `There are 5 principles of strategy and conflict.
+
+1. Observe carefully. Understand people's incentives, assumptions, and perspectives. There job to be done.
+
+2. Prepare ahead. Anticipate possible situations and preserve useful private information. And practice tactics.
+
+3. Test assumptions and remain adaptable. Change your strategy when assumptions change.
+
+4. Manipulate opponents model of reality. Do not share your own hand.
+
+5. Choose your battles. Some battles are best won by not fighting. Never waste time arguing or seeking approval when nothing valuable can be gained.`,
+
+  `There are 2 principles of financial freedom.
+
+1. Be frugal. Preserve your resources and avoid unnecessary expenses.
+
+2. Experiment continuously. Pursue low-cost business opportunities alongside your other responsibilities.
+`
 ];
 
 
