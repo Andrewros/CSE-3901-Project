@@ -1,5 +1,6 @@
 
 const questions = [
+  "What values are most important to you?",
   "What is your dream?",
   "What are the two pillars of personal effectiveness?",
   "Why are failure and success both success?",
@@ -13,6 +14,7 @@ const questions = [
 ];
 
 const answers = [
+  "Being happy and having fun everything else like morality should be because they support these values because your an empathetic person.",
   `You have 3 dreams and write these all down.
 
 1. Become the best version of yourself. Continuously develop your intelligence, initiative, discipline, and abilities. This isn't even necessarily an end goal but something that needs to always be acted on. You should be an ultimate in ur values
