@@ -14,7 +14,7 @@ const questions = [
 ];
 
 const answers = [
-  "Being happy and having fun everything else like morality should be because they support these values because your an empathetic person.",
+  "Being happy and having fun everything else like morality should be because they support these values because your an empathetic person. And then out of these what comes third is achieving your dreams. Nothing above should be sacrificed long term in pursuit of dreams.",
   `You have 3 dreams and write these all down.
 
 1. Become the best version of yourself. Continuously develop your intelligence, initiative, discipline, and abilities. This isn't even necessarily an end goal but something that needs to always be acted on. You should be an ultimate in ur values
