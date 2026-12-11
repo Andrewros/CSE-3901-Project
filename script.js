@@ -63,19 +63,11 @@ const answers = [
 
 4. Separate thought mode from action mode. Think when thinking is useful, but execute once a decision has been made without second guessing.`,
 
-  `There are 5 principles of improvement.
+  `There is 1 principle of improvement.
 
-1. Practice deliberately. Simulate situations, invent problems, test strategies, and learn from feedback. Good way to do this is Journal unique application of this journal every day. This should be studied like the bible.
+1. Practice deliberately. Simulate situations, invent problems, test strategies, and learn from feedback. Good way to do this is Journal unique application of this journal every day. This should be studied like the bible.`,
 
-2. Confront your fears. Study what you fear, prepare for it, and then experience it.
-
-3. Develop fundamental abilities. Train observation, reasoning, communication, influence, and initiative.
-
-4. Internalize knowledge. Repeatedly apply what you learn until it becomes intuitive.
-
-5. Maintain your capabilities. Protect your sleep, exercise regularly, and meditate.`,
-
-  `There are 5 principles of social interaction.
+  `There are 4 principles of social interaction.
 
 1. Take initiative. Many people want the same friendships, conversations, and experiences that you do but are afraid to initiate them. Practice this by talking to 5 people per day.
 
