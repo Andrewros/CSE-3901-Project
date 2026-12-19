@@ -17,7 +17,7 @@ const answers = [
   "Being happy and having fun everything else like morality should be because they support these values because your an empathetic person. And then out of these what comes third is achieving your dreams. Nothing above should be sacrificed long term in pursuit of dreams.",
   `You have 3 dreams and write these all down.
 
-1. Become the best version of yourself. Continuously develop your intelligence, initiative, discipline, and abilities. This isn't even necessarily an end goal but something that needs to always be acted on. You should be an ultimate in ur values
+1. Become the best version of yourself. Continuously develop your intelligence, initiative, discipline, and abilities. This isn't even necessarily an end goal but something that needs to always be acted on. Performing bad actions in the moment makes you more likely to do that in the future thus hurting your goal and the action is harmful to you so your not living it in the moment. Take solace in working towards your dream and not a vice. You should be an ultimate in ur values. Don't consider the costs of an action. Consider the costs of being a person that does an action.
 
 2. Find a wife you love. Build a meaningful relationship with someone you genuinely enjoy spending your life with.
 
@@ -25,7 +25,7 @@ const answers = [
 
   `There are 2 pillars of personal effectiveness.
 
-1. Intelligence. Determine the best actions to take. Continuously improve your ability to reason, learn, and make decisions. Mistakes in real life are invisible intelligences goal is to find these.
+1. Intelligence. Determine the best actions to take. Continuously improve your ability to reason, learn, and make decisions. Mistakes in real life are invisible intelligences goal is to find these. For example people tend to hide mistakes instead of solve them because lazy. 
 
 2. Initiative. Execute those actions. Most people underestimate what they could accomplish because they limit their own actions. Ask yourself what the ideal version of you would do, and then do it.`,
 
@@ -37,7 +37,7 @@ const answers = [
 
 1. Follow your values, not your emotions. Establish rules and follow them, such as not watching TV before 4 PM. Doing some activities less will increase enjoyment while doing them so do that.
 
-2. Accept discomfort. Do not wait until you feel motivated. Confidence and momentum develop through repeated action. Any unhealthy vice simply steals more happiness from the future.
+2. Accept discomfort. Do not wait until you feel motivated. Confidence and momentum develop through repeated action. Any unhealthy vice simply steals more happiness from the future. 
 
 3. Start small. When unmotivated, break tasks into smaller, manageable steps.
 
@@ -47,7 +47,7 @@ const answers = [
 
   `There are 3 principles of controlling your internal world.
 
-1. Recognize feedback loops. Thoughts influence emotions, emotions influence thoughts, and thoughts trigger other thoughts.
+1. Recognize feedback loops. Thoughts influence emotions, emotions influence thoughts, and thoughts trigger other thoughts. There is an evil you inside you trying to sabotage your feedback loops. Recognize it and recognize it's a part of you but don't let it. It gets stronger when hated and weaker when accepted but ignored. Hence why discomfort and haki is so powerful.
 
 2. Accept your emotions. Allow unwanted emotions to exist without letting them dictate your behavior.
 
