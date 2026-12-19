@@ -53,7 +53,7 @@ const answers = [
 
 3. Develop internal validation. Maintain positive self-talk based on your actions. Do not let other people control your emotional state. Remember much of what you are gonna see in the external world is gonna be the loudest people who aren't necessarily gonna be the smartest in fact online the biggest are likely gonna be the ones who can appeal to dumb people and kids since they are a loyal following.`,
 
-  `There are 4 principles of thinking and decision-making.
+  `There are 5 principles of thinking and decision-making.
 
 1. Think in expected value. Accept uncertainty and evaluate actions by their expected long-term value.
 
@@ -61,7 +61,9 @@ const answers = [
 
 3. Consider alternatives. Explore alternative explanations and ask what would have to be true for something to make sense.
 
-4. Separate thought mode from action mode. Think when thinking is useful, but execute once a decision has been made without second guessing.`,
+4. Separate thought mode from action mode. Think when thinking is useful, but execute once a decision has been made without second guessing.
+
+5. Think associatively. Thoughts trigger other thoughts. Use this deliberately to maximize understanding and retention. When making a decision, explicitly articulate why you made it and what problem it solves. For example, instead of thinking "I need a flag," think "I need a flag because tracking visited nodes prevents infinite cycling." When you recognize that you might forget something, create associations that help you reconstruct it. Optimize not only what you think about but also what subsequent thoughts your thoughts trigger. And also what thoughts should remind you of this.`,
 
   `There is 1 principle of improvement.
 
