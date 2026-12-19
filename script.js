@@ -79,7 +79,7 @@ const answers = [
 
   `There are 5 principles of strategy and conflict.
 
-1. Observe carefully. Understand people's incentives, assumptions, and perspectives. There job to be done.
+1. Observe carefully. Understand people's incentives, assumptions, and perspectives. There job to be done. And attack the player not necessarily the game.
 
 2. Prepare ahead. Anticipate possible situations and preserve useful private information. And practice tactics.
 
