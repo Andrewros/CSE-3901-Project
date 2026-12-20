@@ -33,7 +33,7 @@ const answers = [
 
 1. Every worthwhile attempt is valuable. You either achieve a desirable outcome or gain valuable experience. Thus failure and success are both success. The biggest failure is neither. This create your own luck. Many seemingly lucky people simply made more attempts. Fear losing opportunities through inaction not an opportunity going bad. Mistakes are invisible. Imagine being fifty and alone and what will you regret. The failures or the fact that there was that attempt you could have done to make your life better.`,
 
-  `There are 5 principles of discipline and freedom.
+  `There are 3 principles of discipline and freedom.
 
 1. Follow your values, not your emotions. Establish rules and follow them, such as not watching TV before 4 PM. Doing some activities less will increase enjoyment while doing them so do that. But discomfort is proof you are doing well and you should be happy in experiencing it. 
 
@@ -41,21 +41,21 @@ const answers = [
 
 3. Protect your attention. Follow your schedule, focus completely on your work, avoid unnecessary distractions, and take intentional breaks. Enjoy the process itself instead of trying to dilute it with other content.`,
 
-  `There are 2 principles of controlling your internal world.
+  `There are 3 principles of controlling your internal world.
 
 1. Recognize feedback loops. Thoughts influence emotions, emotions influence thoughts, and thoughts trigger other thoughts. There is an evil you inside you trying to sabotage your feedback loops. Recognize it and recognize it's a part of you but don't let it. It gets stronger when hated and weaker when accepted but ignored. Hence why discomfort and haki is so powerful. Accept this but don't let it control you.
 
-2. Develop internal validation. Maintain positive self-talk based on your actions. Do not let other people control your emotional state. Remember much of what you are gonna see in the external world is gonna be the loudest people who aren't necessarily gonna be the smartest in fact online the biggest are likely gonna be the ones who can appeal to dumb people and kids since they are a loyal following.`,
+2. Develop internal validation. Maintain positive self-talk based on your actions. Do not let other people control your emotional state. Remember much of what you are gonna see in the external world is gonna be the loudest people who aren't necessarily gonna be the smartest in fact online the biggest are likely gonna be the ones who can appeal to dumb people and kids since they are a loyal following.
 
-  `There are 4 principles of thinking and decision-making.
+3. Think associatively. Thoughts trigger other thoughts. Use this deliberately to maximize understanding and retention. When making a decision, explicitly articulate why you made it and what problem it solves. For example, instead of thinking "I need a flag," think "I need a flag because tracking visited nodes prevents infinite cycling." When you recognize that you might forget something, create associations that help you reconstruct it. Optimize not only what you think about but also what subsequent thoughts your thoughts trigger. And also what thoughts should remind you of this.`,
+
+  `There are 3 principles of decision-making.
 
 1. Think in expected value. Accept uncertainty and evaluate actions by their expected long-term value. Think about the cost of being a person who performs an action instead of the cost of the action itself.
 
 2. Think scientifically. Update your beliefs using evidence and test your assumptions. And consider alternatives.
 
-3. Separate thought mode from action mode. Think when thinking is useful, but execute once a decision has been made without second guessing.
-
-4. Think associatively. Thoughts trigger other thoughts. Use this deliberately to maximize understanding and retention. When making a decision, explicitly articulate why you made it and what problem it solves. For example, instead of thinking "I need a flag," think "I need a flag because tracking visited nodes prevents infinite cycling." When you recognize that you might forget something, create associations that help you reconstruct it. Optimize not only what you think about but also what subsequent thoughts your thoughts trigger. And also what thoughts should remind you of this.`,
+3. Separate thought mode from action mode. Think when thinking is useful, but execute once a decision has been made without second guessing.`,
 
   `There is 1 principle of improvement.
 
