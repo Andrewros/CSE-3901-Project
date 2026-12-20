@@ -61,7 +61,7 @@ const answers = [
 
 1. Practice deliberately. Simulate situations, invent problems, test strategies, and learn from feedback. Good way to do this is Journal unique application of this journal every day. This should be studied like the bible.`,
 
-  `There are 4 principles of social interaction.
+  `There are 3 principles of social interaction.
 
 1. Take initiative. Many people want the same friendships, conversations, and experiences that you do but are afraid to initiate them. Practice this by talking to 5 people per day.
 
