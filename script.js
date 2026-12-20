@@ -43,15 +43,13 @@ const answers = [
 
   `There are 3 principles of controlling your internal world.
 
-1. Recognize feedback loops. Thoughts influence emotions, emotions influence thoughts, and thoughts trigger other thoughts. There is an evil you inside you trying to sabotage your feedback loops. Recognize it and recognize it's a part of you but don't let it. It gets stronger when hated and weaker when accepted but ignored. Hence why discomfort and haki is so powerful.
+1. Recognize feedback loops. Thoughts influence emotions, emotions influence thoughts, and thoughts trigger other thoughts. There is an evil you inside you trying to sabotage your feedback loops. Recognize it and recognize it's a part of you but don't let it. It gets stronger when hated and weaker when accepted but ignored. Hence why discomfort and haki is so powerful. Accept this but don't let it control you.
 
-2. Accept your emotions. Allow unwanted emotions to exist without letting them dictate your behavior.
-
-3. Develop internal validation. Maintain positive self-talk based on your actions. Do not let other people control your emotional state. Remember much of what you are gonna see in the external world is gonna be the loudest people who aren't necessarily gonna be the smartest in fact online the biggest are likely gonna be the ones who can appeal to dumb people and kids since they are a loyal following.`,
+2. Develop internal validation. Maintain positive self-talk based on your actions. Do not let other people control your emotional state. Remember much of what you are gonna see in the external world is gonna be the loudest people who aren't necessarily gonna be the smartest in fact online the biggest are likely gonna be the ones who can appeal to dumb people and kids since they are a loyal following.`,
 
   `There are 4 principles of thinking and decision-making.
 
-1. Think in expected value. Accept uncertainty and evaluate actions by their expected long-term value.
+1. Think in expected value. Accept uncertainty and evaluate actions by their expected long-term value. Think about the cost of being a person who performs an action instead of the cost of the action itself.
 
 2. Think scientifically. Update your beliefs using evidence and test your assumptions. And consider alternatives.
 
