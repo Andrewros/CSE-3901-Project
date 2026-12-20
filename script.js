@@ -35,15 +35,11 @@ const answers = [
 
   `There are 5 principles of discipline and freedom.
 
-1. Follow your values, not your emotions. Establish rules and follow them, such as not watching TV before 4 PM. Doing some activities less will increase enjoyment while doing them so do that.
+1. Follow your values, not your emotions. Establish rules and follow them, such as not watching TV before 4 PM. Doing some activities less will increase enjoyment while doing them so do that. But discomfort is proof you are doing well and you should be happy in experiencing it. 
 
-2. Accept discomfort. Do not wait until you feel motivated. Confidence and momentum develop through repeated action. Any unhealthy vice simply steals more happiness from the future. 
+2. Start small. When unmotivated, break tasks into smaller, manageable steps.
 
-3. Start small. When unmotivated, break tasks into smaller, manageable steps.
-
-4. Protect your attention. Follow your schedule, focus completely on your work, avoid unnecessary distractions, and take intentional breaks.
-
-5. Enjoy the process. Learn to enjoy performing the work itself rather than only achieving its outcome.`,
+3. Protect your attention. Follow your schedule, focus completely on your work, avoid unnecessary distractions, and take intentional breaks. Enjoy the process itself instead of trying to dilute it with other content.`,
 
   `There are 3 principles of controlling your internal world.
 
@@ -73,19 +69,16 @@ const answers = [
 
 2. Be confident, playful, curious, and energetic.
 
-3. Seek connection, not validation. Express interest without neediness. Focus on whether you genuinely like someone rather than whether they like you.
-
-4. Respect rejection. Never chase someone who wants distance. Some people will just value different things than you just like you value different things than them.`,
+3. Seek connection, not validation. Express interest without neediness. Focus on whether you genuinely like someone rather than whether they like you. As such you also need to respect rejection as someone may have different preferences than you.`,
 
   `There are 5 principles of strategy and conflict.
+1. Manipulate opponents model of reality. Do not share your own hand.
 
-1. Observe carefully. Understand people's incentives, assumptions, and perspectives. There job to be done. And attack the player not necessarily the game.
+2. Observe carefully. Understand people's incentives, assumptions, and perspectives. There job to be done. And attack the player not necessarily the game.
 
-2. Prepare ahead. Anticipate possible situations and preserve useful private information. And practice tactics.
+3. Prepare ahead. Anticipate possible situations and preserve useful private information. And practice tactics.
 
-3. Test assumptions and remain adaptable. Change your strategy when assumptions change.
-
-4. Manipulate opponents model of reality. Do not share your own hand.
+4. Test assumptions and remain adaptable. Change your strategy when assumptions change.
 
 5. Choose your battles. Some battles are best won by not fighting. Never waste time arguing or seeking approval when nothing valuable can be gained.`,
 
