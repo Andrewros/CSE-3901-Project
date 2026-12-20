@@ -41,7 +41,7 @@ const answers = [
 
 3. Protect your attention. Follow your schedule, focus completely on your work, avoid unnecessary distractions, and take intentional breaks. Enjoy the process itself instead of trying to dilute it with other content.`,
 
-  `There are 3 principles of controlling your internal world.
+  `There are 2 principles of controlling your internal world.
 
 1. Recognize feedback loops. Thoughts influence emotions, emotions influence thoughts, and thoughts trigger other thoughts. There is an evil you inside you trying to sabotage your feedback loops. Recognize it and recognize it's a part of you but don't let it. It gets stronger when hated and weaker when accepted but ignored. Hence why discomfort and haki is so powerful. Accept this but don't let it control you.
 
