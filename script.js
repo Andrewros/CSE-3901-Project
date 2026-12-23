@@ -35,7 +35,7 @@ const answers = [
 
   `There are 3 principles of discipline and freedom.
 
-1. Follow your values, not your emotions. Establish rules and follow them, such as not watching TV before 4 PM. Doing some activities less will increase enjoyment while doing them so do that. But discomfort is proof you are doing well and you should be happy in experiencing it. 
+1. Follow your values, not your emotions. Establish rules and follow them, such as not watching TV before 4 PM. Even if you want to try breaking them wait in the future so you know your not acting based on emotion.Doing some activities less will increase enjoyment while doing them so do that. But discomfort is proof you are doing well and you should be happy in experiencing it. 
 
 2. Start small. When unmotivated, break tasks into smaller, manageable steps.
 
