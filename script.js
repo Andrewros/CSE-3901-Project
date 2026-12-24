@@ -10,7 +10,6 @@ const questions = [
   "How do you become better at anything?",
   "How should you interact with other people?",
   "How should you approach strategy and conflict?",
-  "How should you pursue financial freedom?"
 ];
 
 const answers = [
@@ -79,13 +78,6 @@ const answers = [
 4. Test assumptions and remain adaptable. Change your strategy when assumptions change.
 
 5. Choose your battles. Some battles are best won by not fighting. Never waste time arguing or seeking approval when nothing valuable can be gained.`,
-
-  `There are 2 principles of financial freedom.
-
-1. Be frugal. Preserve your resources and avoid unnecessary expenses.
-
-2. Experiment continuously. Pursue low-cost business opportunities alongside your other responsibilities.
-`
 ];
 
 
